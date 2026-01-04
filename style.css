@@ -1,0 +1,163 @@
+*{
+    padding: 0px;
+    margin: opx;
+
+}
+
+body {
+      background:white
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      gap: 70px
+    }
+
+ 
+    .login-box {
+      width: 350px;
+    }
+
+    .box {
+      background:white
+      padding: 40px;
+      text-align: center;
+    }
+
+    .logo {
+      font-family: 'Segoe Script', cursive;
+      font-size: 42px;
+      margin-bottom: 30px;
+    }
+
+
+.box{
+    
+    background-color:white
+    padding: 40px;
+    text-align: center;
+}
+.logo{
+    font-family: font-family: 'Segoe Script', cursive;
+      font-size: 42px;
+      margin-bottom: 30px;
+      
+}
+
+    input {
+      width: 250px;
+      padding: 10px;
+      margin-bottom: 8px;
+      border: 1px solid #dbdbdb;
+      border-radius: 3px;
+      background: #fafafa;
+      font-size: 14px;
+    }
+
+    button {
+      width: 250px;
+      padding: 8px;
+      margin-top: 10px;
+      border: none;
+      background-color: rgb(122, 122, 236);
+      color: #fff;
+      font-weight: bold;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .or {
+      display: flex;
+      align-items: center;
+      margin: 20px 0;
+      color: #8e8e8e;
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    .or::before,
+    .or::after {
+      content:"";
+      flex: 1;
+      height: 1px;
+      background: #dbdbdb;
+    }
+
+    .or span {
+      margin: 15px;
+    }
+
+.fb-login {
+  display: flex;
+  align-items: center;      
+  justify-content: center; 
+  gap: 4px;                
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1877f2;          
+  font-weight: bold;
+  font-size: 15px;
+  margin-bottom: 15px;
+  cursor: pointer;
+}
+
+.fb-login img {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+    .forgot {
+        font-family: Arial, Helvetica, sans-serif;
+      font-size: 12px;
+      color:black
+      cursor: pointer;
+    }
+
+    .signup {
+      margin-top: 10px;
+      padding: 40px;
+      background: #fff;
+      text-align: center;
+      font-size: 14px;
+    }
+
+    .signup span {
+      color:rgb(122, 122, 236);
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+
+.footer-content {
+    justify-content: center;
+    font-size: 12px;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    gap: 20px;
+}
+p {
+    color: #8e8e8e;
+    text-align: center;
+}
+
+a{
+    text-decoration: none;
+    color: #8e8e8e;
+}
+
+a:hover{
+    text-decoration: underline;
+}
+
+.dd-footer{
+  border:none;
+   background:transparent; 
+   font-size:14px;
+    color: gray;
+}
+
+
